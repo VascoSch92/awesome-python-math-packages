@@ -188,6 +188,7 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) f
 - [linopy](https://github.com/PyPSA/linopy) - Linear optimization with N-D labeled arrays in Python.
 - [Nevergrad](https://github.com/facebookresearch/nevergrad) - A Python toolbox for gradient-free optimization.
 - [NLopt](https://github.com/stevengj/nlopt) - A library for nonlinear optimization, wrapping many algorithms for global and local, constrained or unconstrained optimization.
+- [np-lab](https://github.com/simomistralii/np-lab) - Python solvers for NP-hard combinatorial problems such as SAT, TSP and knapsack, with benchmarks comparing them.
 - [optax](https://github.com/google-deepmind/optax) - A gradient processing and optimization library for JAX.
 - [optimistix](https://github.com/patrick-kidger/optimistix) - Nonlinear optimisation (root-finding, least squares, minimisation) in JAX and Equinox.
 - [OR-Tools](https://github.com/google/or-tools) - Google's operations research tools for combinatorial optimization, linear programming and constraint programming.
