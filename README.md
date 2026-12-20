@@ -48,6 +48,7 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) f
 - [findiff](https://github.com/maroba/findiff) - Python package for numerical derivatives and partial differential equations in any number of dimensions.
 - [FiPy](https://github.com/usnistgov/fipy) - A finite volume PDE solver written in Python.
 - [firedrake](https://github.com/firedrakeproject/firedrake) - An automated system for the portable solution of partial differential equations using the finite element method.
+- [RoundProof](https://github.com/nazeeh111/RoundProof) - Generates binary32 residual kernels and verifies correct rounding against compiled AArch64 instructions.
 - [foof](https://github.com/fooof-tools/fooof) - Parameterizing neural power spectra into periodic & aperiodic components.
 - [harmonica](https://github.com/fatiando/harmonica) - Forward modeling, inversion, and processing gravity and magnetic data.
 - [MutatorMath](https://github.com/LettError/MutatorMath) - Python library for piecewise linear interpolation in multiple dimensions with multiple, arbitrarily placed, masters.
